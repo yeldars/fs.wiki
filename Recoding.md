@@ -1,5 +1,6 @@
 Welcome to the fs wiki!
 
+https://wiki.freeswitch.org/wiki/Misc._Dialplan_Tools_record_session
 
         <action application="set" data="RECORD_TITLE=Recording ${destination_number} ${caller_id_number} ${strftime(%Y-%m-%d %H:%M)}"/>
         <action application="set" data="RECORD_COPYRIGHT=(c) 2009"/>
